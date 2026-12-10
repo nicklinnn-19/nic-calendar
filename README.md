@@ -6,7 +6,7 @@
 
 <p align="center">在 Windows 桌面整理课表、日程、待办和重要日子。</p>
 
-<p align="center"><strong><a href="https://github.com/nicklinnn-19/nic-calendar/releases/download/v0.6.0/nic-calendar-0.6.0-windows-x64-setup.exe">下载 Windows 安装版</a></strong> · <a href="https://github.com/nicklinnn-19/nic-calendar/releases/tag/v0.6.0">查看 0.6.0 更新</a> · <a href="使用指南.md">使用说明</a></p>
+<p align="center"><strong><a href="https://github.com/nicklinnn-19/nic-calendar/releases/download/v0.6.1/nic-calendar-0.6.1-windows-x64-setup.exe">下载 Windows 安装版</a></strong> · <a href="https://github.com/nicklinnn-19/nic-calendar/releases/tag/v0.6.1">查看 0.6.1 更新</a> · <a href="使用指南.md">使用说明</a></p>
 
 ![浅色周视图，按颜色区分课程和个人日程](screenshots/week-light.png)
 
@@ -48,9 +48,9 @@
 
 ## 下载与安装
 
-当前公开版本为 **0.6.0**，适用于 **Windows 10 / 11 x64**。
+当前公开版本为 **0.6.1**，适用于 **Windows 10 / 11 x64**。
 
-1. 下载 [nic-calendar-0.6.0-windows-x64-setup.exe](https://github.com/nicklinnn-19/nic-calendar/releases/download/v0.6.0/nic-calendar-0.6.0-windows-x64-setup.exe) 并运行安装程序。
+1. 下载 [nic-calendar-0.6.1-windows-x64-setup.exe](https://github.com/nicklinnn-19/nic-calendar/releases/download/v0.6.1/nic-calendar-0.6.1-windows-x64-setup.exe) 并运行安装程序。
 2. 从旧版升级时，先保存编辑并从系统托盘退出旧版。安装版也可在「偏好设置 → 应用更新」检查新版。
 3. 如果发现公开版与早期自用版两份资料，安装版会让你选择继续使用哪一份。
 
