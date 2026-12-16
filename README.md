@@ -6,7 +6,7 @@
 
 <p align="center">在 Windows 桌面整理课表、日程、待办和重要日子。</p>
 
-<p align="center"><strong><a href="https://github.com/nicklinnn-19/nic-calendar/releases/download/v0.6.1/nic-calendar-0.6.1-windows-x64-setup.exe">下载 Windows 安装版</a></strong> · <a href="https://github.com/nicklinnn-19/nic-calendar/releases/tag/v0.6.1">查看 0.6.1 更新</a> · <a href="使用指南.md">使用说明</a></p>
+<p align="center"><strong><a href="https://github.com/nicklinnn-19/nic-calendar/releases/download/v0.6.2/nic-calendar-0.6.2-windows-x64-setup.exe">下载 Windows 安装版</a></strong> · <a href="https://github.com/nicklinnn-19/nic-calendar/releases/tag/v0.6.2">查看 0.6.2 更新</a> · <a href="使用指南.md">使用说明</a></p>
 
 ![浅色周视图，按颜色区分课程和个人日程](screenshots/week-light.png)
 
@@ -24,7 +24,8 @@
 
 <p align="center"><sub>今日概览 · 今天要做什么、什么时候有空，都在同一页</sub></p>
 
-- **先看今天。** 概览集中显示当日安排、待办进度、剩余空闲和接下来的事项。
+- **先看今天。** 一页看清当日安排、剩余空闲和接下来的事项。点圆圈就能完成待办，已完成的任务会滑到列表底部，再点一次即可恢复。
+- **看看哪天还能排。** 侧栏分色堆叠柱显示每天的日程分布，方便比较一周里的忙闲。
 - **把待办安排进日历。** 记录截止日期、优先级、预计耗时、标签和子任务。空闲时间页面根据现有安排推荐可用时段，确认后创建日程。
 - **记住重要日子。** 为生日、纪念日或考试设置日期和倒数，放到桌面夹卡，随时看见。
 - **需要提醒时及时收到。** 为日程和任务设置提醒，程序在系统托盘运行时可以继续发送 Windows 通知。
@@ -48,9 +49,9 @@
 
 ## 下载与安装
 
-当前公开版本为 **0.6.1**，适用于 **Windows 10 / 11 x64**。
+当前公开版本为 **0.6.2**，适用于 **Windows 10 / 11 x64**。
 
-1. 下载 [nic-calendar-0.6.1-windows-x64-setup.exe](https://github.com/nicklinnn-19/nic-calendar/releases/download/v0.6.1/nic-calendar-0.6.1-windows-x64-setup.exe) 并运行安装程序。
+1. 下载 [nic-calendar-0.6.2-windows-x64-setup.exe](https://github.com/nicklinnn-19/nic-calendar/releases/download/v0.6.2/nic-calendar-0.6.2-windows-x64-setup.exe) 并运行安装程序。
 2. 从旧版升级时，先保存编辑并从系统托盘退出旧版。安装版也可在「偏好设置 → 应用更新」检查新版。
 3. 如果发现公开版与早期自用版两份资料，安装版会让你选择继续使用哪一份。
 
