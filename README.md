@@ -1,68 +1,93 @@
-<p align="center"><img src="icon.png" width="88" alt="nic日历图标"></p>
+<p align="center">
+  <img src="icon.png" width="84" alt="nic日历图标">
+</p>
 
 <h1 align="center">nic日历</h1>
 
-<p align="center">给课程与生活，一点有序的空间。</p>
+<p align="center"><strong>课内课外，同屏见。</strong></p>
 
-<p align="center">在 Windows 桌面整理课表、日程、待办和重要日子。</p>
+<p align="center">一学期的课、今天的待办、周末的约，都放进同一张 Windows 桌面日历。</p>
 
-<p align="center"><strong><a href="https://github.com/nicklinnn-19/nic-calendar/releases/download/v0.6.2/nic-calendar-0.6.2-windows-x64-setup.exe">下载 Windows 安装版</a></strong> · <a href="https://github.com/nicklinnn-19/nic-calendar/releases/tag/v0.6.2">查看 0.6.2 更新</a> · <a href="使用指南.md">使用说明</a></p>
+<p align="center">
+  <strong><a href="https://github.com/nicklinnn-19/nic-calendar/releases/download/v0.6.4/nic-calendar-0.6.4-windows-x64-setup.exe">下载 Windows 安装版</a></strong>
+  · <a href="https://github.com/nicklinnn-19/nic-calendar/releases/latest">最新版本</a>
+  · <a href="#下载与安装">安装说明</a>
+  · <a href="https://github.com/nicklinnn-19/nic-calendar/issues">反馈建议</a>
+</p>
 
-![浅色周视图，按颜色区分课程和个人日程](screenshots/week-light.png)
+<p align="center"><sub>Windows 10 / 11 x64　·　无需注册　·　日程保存在本机</sub></p>
 
-<p align="center"><sub>周视图 · 课程、个人安排与当前时间一目了然</sub></p>
+## 这节课，在哪儿上？
 
-## 把一周安排看清楚
+学校发来的课表，无论是 **Excel、Word、PDF 还是一张截图**，都可以导入。核对开学日期、节次和单双周，一学期的课就排进了周历。
 
-- **课表和日程放在一起。** 日、周、月视图展示不同时间尺度，自定义日历和颜色帮助区分课程、工作与生活。
-- **按真实学期安排课程。** 导入课表时设置教学周、节次和单双周。课程变动时可选择调整本次或后续安排。
-- **直接在时间轴上安排。** 拖动日程、在空白处创建事项，悬停卡片查看完整信息。打开日、周视图时自动定位到值得关注的时间段。
+周五早上赶去上摄影课，鼠标在「摄影基础」上停一下，**艺术楼 302** 就出现在眼前。老师、教学周和上课时间，也在同一张卡片里。
 
-## 从今天开始安排
+<p align="center">
+  <a href="posters/01-cover.png"><img src="posters/thumbs/01-cover.webp" alt="nic日历｜课内课外，同屏见" width="32%"></a>
+  <a href="posters/02-import.png"><img src="posters/thumbs/02-import.webp" alt="课表导入｜从图片、Excel、Word 或 PDF 导入一学期的课程" width="32%"></a>
+  <a href="posters/03-hover.png"><img src="posters/thumbs/03-hover.webp" alt="悬停详情｜摄影基础，周五 09:00，艺术楼 302" width="32%"></a>
+</p>
 
-![今日概览，显示日程、待办和空闲时间](screenshots/overview-light.png)
+<p align="center"><sub>点击任一海报查看高清图</sub></p>
 
-<p align="center"><sub>今日概览 · 今天要做什么、什么时候有空，都在同一页</sub></p>
+## 周末那杯咖啡，哪天喝？
 
-- **先看今天。** 一页看清当日安排、剩余空闲和接下来的事项。点圆圈就能完成待办，已完成的任务会滑到列表底部，再点一次即可恢复。
-- **看看哪天还能排。** 侧栏分色堆叠柱显示每天的日程分布，方便比较一周里的忙闲。
-- **把待办安排进日历。** 记录截止日期、优先级、预计耗时、标签和子任务。空闲时间页面根据现有安排推荐可用时段，确认后创建日程。
-- **记住重要日子。** 为生日、纪念日或考试设置日期和倒数，放到桌面夹卡，随时看见。
-- **需要提醒时及时收到。** 为日程和任务设置提醒，程序在系统托盘运行时可以继续发送 Windows 通知。
+在周六的空白处，从 **14:00 拖到 15:30**。松开鼠标，起止时间已经填好，写上「咖啡约会」就能保存。
 
-## 让桌面适合自己的节奏
+临时想改到周日？把卡片往右拖一格。还没想好哪天合适？把鼠标移到侧栏的统计图上，看看那天有哪些安排、各占多久、还剩多少空闲。
 
-![深色周视图，保留课程分类颜色](screenshots/week-dark.png)
+<p align="center">
+  <a href="posters/04-quick-add.png"><img src="posters/thumbs/04-quick-add.webp" alt="快速添加｜在周历空白处向下拖选 14:00 到 15:30" width="32%"></a>
+  <a href="posters/05-reschedule.png"><img src="posters/thumbs/05-reschedule.webp" alt="拖动改期｜把周六的咖啡约会移到周日" width="32%"></a>
+  <a href="posters/06-schedule-stats.png"><img src="posters/thumbs/06-schedule-stats.webp" alt="日程统计｜逐项查看周五的日程时长和空闲时间" width="32%"></a>
+</p>
 
-<p align="center"><sub>深色模式 · 保留清晰的时间刻度与日历颜色</sub></p>
+## 作业交了，离影展开幕还有 7 天
 
-支持浅色、深色与跟随系统。桌面夹卡可以显示下一项或今日安排，也可以挂起关注的事项，自由拖动并记住位置。启用天气后，日历和今日概览可以显示所选城市的天气，逐小时预报支持横向浏览。
+勾掉「交摄影作业」，它会滑到待办列表底部。接下来要去取胶卷，预计半小时。打开**空闲时间**，选一个合适的时段，确认后就能排进日历。
 
-图片来自隔离测试环境，课程和日程均为演示数据。
+把毕业影展设为**重要日期**，点「挂到桌面」。收起日历，倒计时还留在屏幕一角。平时也可以让这张夹卡显示下一项日程或今天的安排。
 
-## 导入、备份与更新
+<p align="center">
+  <a href="posters/07-tasks.png"><img src="posters/thumbs/07-tasks.webp" alt="今日待办｜勾选已完成的摄影作业" width="32%"></a>
+  <a href="posters/08-countdown.png"><img src="posters/thumbs/08-countdown.webp" alt="重要日期｜毕业影展倒计时 7 天" width="32%"></a>
+  <a href="posters/09-desktop-card.png"><img src="posters/thumbs/09-desktop-card.webp" alt="桌面夹卡｜收起日历，影展倒计时仍显示在桌面右上角" width="32%"></a>
+</p>
 
-- 从图片、PDF、Word 或 Excel 整理课表，使用本地 OCR 识别后可核对和修改。
-- 导入 ICS 日历时可预览并选择项目，也可以按日历或日期范围导出。
-- 日程和设置保存在本机。支持导出备份与恢复，安装版更新前会备份现有资料。
-- 天气功能需要联网，并在设置中填写自己的和风天气 API Host 与凭据。应用内可选择城市并测试连接。
+## 看看实际界面
+
+下方是使用演示数据的应用截图。点击图片可以放大查看。
+
+<p align="center">
+  <a href="screenshots/week-light.png"><img src="screenshots/week-light.png" alt="浅色周视图，课程和个人日程按颜色区分" width="32%"></a>
+  <a href="screenshots/overview-light.png"><img src="screenshots/overview-light.png" alt="今日概览，集中查看日程、待办和空闲时间" width="32%"></a>
+  <a href="screenshots/week-dark.png"><img src="screenshots/week-dark.png" alt="深色周视图，保留课程和日历分类颜色" width="32%"></a>
+</p>
+
+- **日、周、月视图**　按颜色区分课程和个人安排。遇到调课，可以只改这一次，也可以调整后续课程。
+- **今日概览**　查看下一项安排和剩余空闲。待办可以设置截止日期、优先级、预计耗时、标签和子任务。误点完成，再点一次即可恢复。
+- **桌面与提醒**　外观可选浅色、深色或跟随系统。夹卡可以拖到屏幕角落，下次打开会记住位置。日程和待办都支持 Windows 通知。
+- **天气**　可选功能。在设置中填写自己的和风天气 API Host 和凭据，选好城市后即可查看逐小时预报。
 
 ## 下载与安装
 
-当前公开版本为 **0.6.2**，适用于 **Windows 10 / 11 x64**。
+适用于 **Windows 10 / 11 x64**。前往 [最新发布页](https://github.com/nicklinnn-19/nic-calendar/releases/latest)，在 **Assets** 中下载文件名以 `windows-x64-setup.exe` 结尾的安装包。页面里的 `Source code` 压缩包只包含本仓库的文档和素材。
 
-1. 下载 [nic-calendar-0.6.2-windows-x64-setup.exe](https://github.com/nicklinnn-19/nic-calendar/releases/download/v0.6.2/nic-calendar-0.6.2-windows-x64-setup.exe) 并运行安装程序。
-2. 从旧版升级时，先保存编辑并从系统托盘退出旧版。安装版也可在「偏好设置 → 应用更新」检查新版。
-3. 如果发现公开版与早期自用版两份资料，安装版会让你选择继续使用哪一份。
+1. **首次安装**　运行安装包。安装包尚未进行商业代码签名，Windows 可能显示「未知发行者」。可用发布页的 `SHA256SUMS.txt` 核对下载文件。
+2. **从旧版升级**　手动安装前，请先保存编辑并从系统托盘退出旧版。安装版也可以在「偏好设置 → 应用更新」中检查更新，更新前会自动备份。
+3. **保留旧资料**　如果检测到公开版和早期自用版两份资料，按提示选择要继续使用的一份。两份资料都会保留。
 
-安装包未进行商业代码签名，Windows 可能显示未知发行者。发行页提供 SHA256SUMS.txt 用于核对下载文件。GitHub 的 Source code 压缩包是本仓库的说明文件，运行程序请下载上面的安装包。
+## 数据、备份与通知
 
-## 数据与提醒
+- 日程和设置保存在本机，可以导出备份并恢复。导入 ICS 日历时可以先预览、再选择项目，也可以按日历或日期范围导出。
+- 课表图片识别和文件解析在本机完成。导入前请核对识别结果，尤其是第一教学周的日期和学校作息。天气查询和检查更新需要联网。
+- 接收提醒需要允许 Windows 通知，并保持应用运行。关闭主窗口后，程序可以在托盘继续提醒。完全退出或关机后，提醒会停止。
 
-日程保存在 Windows 用户资料目录中。应用无需账号，OCR 在本机运行。天气查询和检查更新需要联网。提醒需要程序运行且 Windows 允许通知，退出托盘或关机后提醒停止。[隐私说明](PRIVACY.md)
+[使用指南](使用指南.md) · [隐私说明](PRIVACY.md) · [各版本更新记录](https://github.com/nicklinnn-19/nic-calendar/releases)
 
 ## 反馈与许可
 
-欢迎在 [Issues](https://github.com/nicklinnn-19/nic-calendar/issues) 反馈使用问题或建议。反馈时请描述操作步骤、应用版本和 Windows 版本，截图请遮住个人日程。
+欢迎在 [Issues](https://github.com/nicklinnn-19/nic-calendar/issues) 提交问题或建议。报告问题时，请附上应用版本、Windows 版本和复现步骤。上传截图前，请遮住个人日程。
 
-本仓库提供程序下载、使用说明与版本记录。项目自有代码和素材保留权利，详见 [LICENSE.txt](LICENSE.txt)。第三方组件遵循各自许可，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+本仓库提供程序下载、使用说明与版本记录。项目自有代码和素材保留权利，详见 [许可说明](LICENSE.txt)。第三方组件遵循各自的许可，详见 [第三方组件说明](THIRD_PARTY_NOTICES.md)。
