@@ -57,7 +57,7 @@
 
 ## 看看实际界面
 
-下方是使用演示数据的应用截图。点击图片可以放大查看。
+以下截图来自 nic日历 v0.6.4，使用演示数据。点击图片可放大查看。
 
 <p align="center">
   <a href="screenshots/week-light.png"><img src="screenshots/week-light.png" alt="浅色周视图，课程和个人日程按颜色区分" width="32%"></a>
